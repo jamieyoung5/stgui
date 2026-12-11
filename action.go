@@ -48,6 +48,11 @@ func Quit() Action {
 	return Action{kind: actionQuit}
 }
 
+// Screen is the screen a Push or Replace opens, nil for anything else.
+func (a Action) Screen() *Screen {
+	return a.screen
+}
+
 func (a Action) String() string {
 	switch a.kind {
 	case actionPush:

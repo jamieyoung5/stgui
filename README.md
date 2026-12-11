@@ -53,7 +53,7 @@ screen := stgui.NewScreen(board.Focus(0, 0),
 	stgui.Row(status),
 )
 
-stgui.NewApp(screen).QuitOn("q").Run()
+stgui.NewApp(screen).QuitOn(stgui.KeyCtrlC).Run()
 ```
 
 `OnKey` gets the input and the cursor, so one handler covers every cell.
